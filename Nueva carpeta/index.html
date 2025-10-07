@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sherlyn Acuña</title>
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css">
+
+  <style>
+    /* ====== ESTILOS GENERALES ====== */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #f7c4e8, #c3a6ff);
+      color: #333;
+      min-height: 100vh;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 40px;
+      color: #5e1b89;
+      font-size: 2.5em;
+      letter-spacing: 2px;
+      text-shadow: 2px 2px 5px rgba(120, 50, 160, 0.3);
+    }
+
+    .perfil-container {
+      background: #fff;
+      width: 90%;
+      max-width: 950px;
+      margin: 40px auto;
+      border-radius: 20px;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .header-perfil {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 40px;
+      background: linear-gradient(90deg, #d288ff, #f3b6f0);
+      color: #fff;
+    }
+
+    .header-perfil img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      border: 6px solid #fff;
+      box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.4);
+      object-fit: cover;
+    }
+
+    .header-info {
+      flex: 1;
+      margin-left: 30px;
+    }
+
+    .header-info p {
+      font-size: 1.1rem;
+      margin: 8px 0;
+      font-weight: 500;
+    }
+
+    .header-info b {
+      color: #ffecfa;
+    }
+
+    .section {
+      padding: 30px 40px;
+      border-top: 1px solid #eee;
+    }
+
+    .section h2 {
+      color: #821b9c;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      border-left: 5px solid #f26ec5;
+      padding-left: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 30px;
+      font-size: 1rem;
+    }
+
+    .info-grid p {
+      margin: 5px 0;
+      color: #444;
+    }
+
+    .info-grid span {
+      color: #7c1ea5;
+      font-weight: bold;
+    }
+
+    /* ===== EFECTO AL PASAR ===== */
+    .perfil-container:hover {
+      box-shadow: 0 0 30px rgba(180, 90, 230, 0.4);
+      transform: scale(1.01);
+      transition: all 0.3s ease;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .header-perfil {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .header-info {
+        margin-left: 0;
+        margin-top: 20px;
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🌸 Sherlyn Alegria 🌸</h1>
+
+  <div class="perfil-container">
+
+    <div class="header-perfil">
+      <img src="perfil.jpg" alt="Foto de perfil">
+      <div class="header-info">
+        <p>Género: <b>Femenino</b></p>
+        <p>Raza: <b>Sepa</b></p>
+        <p>Nacimiento: <b>21 Septiembre</b></p>
+        <p>Calle: <b>Gardenias</b></p>
+        <p>Ciudad: <b>Reynosa</b></p>
+        <p>Teléfono: <b>8992188963</b></p>
+        <p>Celular: <b>8992188963</b></p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2><i class="fa fa-user"></i> Información Básica</h2>
+      <div class="info-grid">
+        <p>Correo: <span>Sherlynacuña12@gmail.com</span></p>
+        <p>Altura: <span>1.66 mts</span></p>
+        <p>Peso: <span>69 kg</span></p>
+        <p>Color de pelo: <span>Negro</span></p>
+        <p>Tipo de Sangre: <span>O+</span></p>
+        <p>Signo Zodiacal: <span>Virgo</span></p>
+        <p>Apellido Materno: <span>Zaleta</span></p>
+        <p>Estado Civil: <span>Noviazgo</span></p>
+        <p>Educación: <span>Preparatoria</span></p>
+        <p>Historial de enfermedades: <span>Ninguna</span></p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2><i class="fa fa-briefcase"></i> Información de Empleo</h2>
+      <div class="info-grid">
+        <p>Estado del Empleo: <span>Industria Alheli</span></p>
+        <p>Salario Mensual: <span>No pagan</span></p>
+        <p>Ocupación: <span>Muchas cosas</span></p>
+        <p>Nombre de la Empresa: <span>Computadora códigos</span></p>
+        <p>Tamaño de la Empresa: <span>No sé</span></p>
+        <p>Industria: <span>Sepa</span></p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
